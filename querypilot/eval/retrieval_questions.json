@@ -1,0 +1,116 @@
+[
+    {
+        "id": 1,
+        "question": "Who has to sign off before I buy software that costs more than ₹10,000?",
+        "source": "sample_policy.txt",
+        "must_contain": "10,000"
+    },
+    {
+        "id": 2,
+        "question": "Can I buy a developer tool licence without asking my manager?",
+        "source": "sample_policy.txt",
+        "must_contain": "10,000"
+    },
+    {
+        "id": 3,
+        "question": "What happens to a cloud expense claim that has no project reference?",
+        "source": "sample_policy.txt",
+        "must_contain": "project reference"
+    },
+    {
+        "id": 4,
+        "question": "How many days after a trip do I have to file my travel claim?",
+        "source": "sample_policy.txt",
+        "must_contain": "30 days"
+    },
+    {
+        "id": 5,
+        "question": "How long does the finance team take to review a claim?",
+        "source": "sample_policy.txt",
+        "must_contain": "10 working days"
+    },
+    {
+        "id": 6,
+        "question": "Do I need receipts to claim the daily meal allowance?",
+        "source": "travel_policy.txt",
+        "must_contain": "receipts are not required"
+    },
+    {
+        "id": 7,
+        "question": "How much food allowance do I get per day on a business trip?",
+        "source": "travel_policy.txt",
+        "must_contain": "1,500"
+    },
+    {
+        "id": 8,
+        "question": "Who must approve an expensive trip before it is booked?",
+        "source": "travel_policy.txt",
+        "must_contain": "50,000"
+    },
+    {
+        "id": 9,
+        "question": "Which class of flight is the default for short trips?",
+        "source": "travel_policy.txt",
+        "must_contain": "economy"
+    },
+    {
+        "id": 10,
+        "question": "What happens to cloud resources that have no project tag?",
+        "source": "cloud_spending_policy.txt",
+        "must_contain": "7 days"
+    },
+    {
+        "id": 11,
+        "question": "At what point does finance warn a department about its cloud budget?",
+        "source": "cloud_spending_policy.txt",
+        "must_contain": "80 percent"
+    },
+    {
+        "id": 12,
+        "question": "Who approves cloud spending that goes over the budget?",
+        "source": "cloud_spending_policy.txt",
+        "must_contain": "100 percent"
+    },
+    {
+        "id": 13,
+        "question": "What details are needed to register a new vendor?",
+        "source": "vendor_onboarding_policy.pdf",
+        "must_contain": "tax identification number"
+    },
+    {
+        "id": 14,
+        "question": "Who approves a vendor we expect to pay more than 100,000 a year?",
+        "source": "vendor_onboarding_policy.pdf",
+        "must_contain": "100,000"
+    },
+    {
+        "id": 15,
+        "question": "Which vendors have to go through a security review?",
+        "source": "vendor_onboarding_policy.pdf",
+        "must_contain": "security review"
+    },
+    {
+        "id": 16,
+        "question": "What is the company's remote work policy?",
+        "source": null,
+        "must_contain": null
+    },
+    {
+        "id": 17,
+        "question": "How many days of annual leave do employees get?",
+        "source": null,
+        "must_contain": null
+    },
+    {
+        "id": 18,
+        "question": "What is the dress code for client meetings?",
+        "source": null,
+        "must_contain": null
+    },
+    {
+        "id": 19,
+        "question": "Where can employees park at the office?",
+        "source": null,
+        "must_contain": null
+    }
+]

@@ -44,5 +44,39 @@ def build_index():
     print(f"Indexed {len(chunks)} chunks. Collection now holds {collection.count()}.")
 
 
+def search(query, k=3):
+    """Return the k chunks closest in meaning to the query, best match first."""
+    collection = get_collection()
+    query_vector = embed(query)
+
+    results = collection.query(query_embeddings=[query_vector], n_results=k)
+
+    hits = []
+    for text, meta, distance in zip(
+        results["documents"][0],
+        results["metadatas"][0],
+        results["distances"][0],
+    ):
+        hits.append({
+            "text": text,
+            "source": meta["source"],
+            "page": None if meta["page"] == -1 else meta["page"],
+            "distance": distance,
+        })
+    return hits
+
+
 if __name__ == "__main__":
     build_index()
+
+    questions = [
+        "Who needs to approve a software purchase?",
+        "How long do I have to submit a travel claim?",
+        "What must I include when submitting cloud costs?",
+        "What is the company's remote work policy?",
+    ]
+    for question in questions:
+        print(f"\nQ: {question}")
+        for hit in search(question, k=3):
+            print(f"  {hit['distance']:.3f}  {hit['source']} (page {hit['page']})")
+            print(f"         {hit['text'][:80]!r}")
