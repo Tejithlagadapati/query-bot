@@ -1,0 +1,17 @@
+{
+  "1":  {"contains": ["manager"], "avoids": ["or more", "at least"]},
+  "2":  {"contains": ["10,000"], "avoids": []},
+  "3":  {"contains": ["processed"], "avoids": []},
+  "4":  {"contains": ["30 days"], "avoids": []},
+  "5":  {"contains": ["10"], "avoids": []},
+  "6":  {"contains": ["not required"], "avoids": []},
+  "7":  {"contains": ["1,500"], "avoids": []},
+  "8":  {"contains": ["department head"], "avoids": []},
+  "9":  {"contains": ["economy"], "avoids": []},
+  "10": {"contains": ["7 days"], "avoids": []},
+  "11": {"contains": ["80"], "avoids": []},
+  "12": {"contains": ["department head"], "avoids": []},
+  "13": {"contains": ["tax", "bank"], "avoids": []},
+  "14": {"contains": ["finance head"], "avoids": []},
+  "15": {"contains": ["data"], "avoids": []}
+}
